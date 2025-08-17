@@ -1,0 +1,36 @@
+#parent{
+    position: relative;
+    height: 200px;
+    width: 300px;
+    overflow: hidden;
+}
+
+#main{
+    position: absolute;
+}
+
+#slider{
+    top:85px;
+    left: 135px;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    position: absolute;
+    background-color: rgba(255, 0, 0, 0.699);
+    transition: height 1s, width 1s, border-radius 1s, top 1s, left 1s;
+}
+#parent:hover>#slider{
+    animation-name: rotate;
+    animation-duration: 1s;
+    height: 200px;
+    width: 300px;
+    border-radius: 0;
+    top: 0;
+    left: 0;
+}
+
+@keyframes rotate{
+    100%{
+        transform: rotate(720deg);
+}
+}

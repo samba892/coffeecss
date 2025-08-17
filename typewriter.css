@@ -1,0 +1,22 @@
+h1{
+    overflow: hidden;
+    border-right: 2px solid rgba(0, 0, 0, 0.5);
+    width: 0;
+    white-space: nowrap;
+    animation-name: typing, blink;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: steps(20, end);  
+}
+
+@keyframes typing{
+    from{width: 0;}
+
+    to{width:22ch}
+}
+
+@keyframes blink {
+    50%{
+         border-right: 2px solid black;
+}
+}

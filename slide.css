@@ -1,0 +1,25 @@
+#parent{
+    position: relative;
+    display: flex;
+}
+
+#main{
+    position: absolute;
+}
+
+
+#slider{
+    position: absolute;
+    top:200px;
+    overflow: hidden;
+    width: 300px;
+    height: 0px;
+    background-color: rgba(255, 0, 0, 0.64);
+    transition: width 2s, height 2s, top 2s;
+}
+
+#parent:hover>#slider{
+    display: block;
+    top:0px;
+    height:200px;
+}
